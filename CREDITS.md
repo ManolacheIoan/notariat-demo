@@ -15,6 +15,7 @@ Fișierele sunt redimensionate și convertite în WebP (640 / 1024 / 1600 px) î
 | `sigiliu-*.webp` | Sigiliu de lemn pentru ceară | Raymond Petrik ([@raymondpetrik](https://unsplash.com/@raymondpetrik)) | https://unsplash.com/photos/OlIUGzk4His |
 | `cabinet-*.webp` | Cabinet de lucru cu birou sculptat | Guo Zilong ([@chris1113](https://unsplash.com/@chris1113)) | https://unsplash.com/photos/7Xb8bmF6RXs |
 | `documente-*.webp` | Mână care scrie cu stiloul | Cytonn Photography ([@cytonn_photography](https://unsplash.com/@cytonn_photography)) | https://unsplash.com/photos/GJao3ZTX9gU |
+| `modern-*.webp` | Birou modern cu perete de sticlă (header) | fotograf Pexels | https://www.pexels.com/photo/36175676/ (Pexels License) |
 
 `public/og.jpg` (imaginea Open Graph) este compusă din `birou` + text.
 

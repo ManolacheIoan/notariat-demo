@@ -55,7 +55,7 @@ function Hero() {
         </div>
         <div className="relative lg:col-span-5">
           <div className="absolute -inset-3 hidden border border-aur/50 lg:block" aria-hidden />
-          <Photo name="birou" priority sizes="(min-width: 1024px) 40vw, 100vw" className="aspect-[4/3] lg:aspect-[4/5]" imgClass="object-[50%_60%]" />
+          <Photo name="modern" priority sizes="(min-width: 1024px) 40vw, 100vw" className="aspect-[4/3] lg:aspect-[4/5]" imgClass="object-[45%_50%]" />
           <div className="absolute -bottom-6 left-6 hidden max-w-[16rem] bg-navy p-5 text-hartie shadow-xl sm:block">
             <p className="font-serif text-xl leading-snug">Fiecare clauză, explicată înainte de semnare.</p>
           </div>

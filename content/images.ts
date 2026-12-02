@@ -9,6 +9,7 @@ export const stock = {
   sigiliu: { w: 2000, h: 2870, alt: "Sigiliu de lemn pentru ceară, pe o masă cu documente" },
   cabinet: { w: 2000, h: 2666, alt: "Cabinet de lucru cu birou sculptat, lampă și scaun de epocă" },
   documente: { w: 2000, h: 1335, alt: "Mână care scrie cu stiloul pe o foaie albă" },
+  modern: { w: 2400, h: 1597, alt: "Birou modern și luminos, cu perete de sticlă, mobilier alb și tablouri abstracte" },
 } as const;
 
 export type StockKey = keyof typeof stock;

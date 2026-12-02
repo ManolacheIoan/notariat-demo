@@ -58,9 +58,19 @@ export function Header() {
         Sari la conținut
       </a>
       <div className="bar container-x flex items-center justify-between gap-6">
-        <Link href="/" className="shrink-0">
+        <a
+          href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/`}
+          className="shrink-0"
+          onClick={(e) => {
+            // Reîncărcare completă a paginii principale, pornind de sus.
+            e.preventDefault();
+            history.scrollRestoration = "manual";
+            window.scrollTo(0, 0);
+            window.location.assign(e.currentTarget.href);
+          }}
+        >
           <Logo /><span className="sr-only"> – pagina principală</span>
-        </Link>
+        </a>
         <nav aria-label="Navigare principală" className="hidden xl:block">
           <ul className="flex items-center gap-7 text-[14px] text-muted">
             {nav.map((n) => (
